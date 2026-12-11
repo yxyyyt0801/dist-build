@@ -67,15 +67,6 @@
         <flatten.dependency.mode>all</flatten.dependency.mode>
         <flatten.mode>resolveCiFriendliesOnly</flatten.mode>
         <updatePomFile>true</updatePomFile>
-        <flatten.pomElements.parent>expand</flatten.pomElements.parent>
-        <flatten.pomElements.properties>keep</flatten.pomElements.properties>
-        <flatten.pomElements.dependencyManagement>interpolate</flatten.pomElements.dependencyManagement>
-        <flatten.pomElements.dependencies>resolve</flatten.pomElements.dependencies>
-        <flatten.pomElements.distributionManagement>remove</flatten.pomElements.distributionManagement>
-        <flatten.pomElements.repositories>remove</flatten.pomElements.repositories>
-        <flatten.pomElements.url>resolve</flatten.pomElements.url>
-        <flatten.pomElements.scm>resolve</flatten.pomElements.scm>
-        <flatten.pomElements.developers>resolve</flatten.pomElements.developers>
 
         <!-- maven-checkstyle-plugin -->
         <disable.checks>true</disable.checks>
@@ -333,18 +324,6 @@
                         <flattenDependencyMode>${flatten.dependency.mode}</flattenDependencyMode>
                         <flattenMode>${flatten.mode}</flattenMode>
                         <updatePomFile>${updatePomFile}</updatePomFile>
-                        <pomElements>
-                            <parent>${flatten.pomElements.parent}</parent>
-                            <properties>${flatten.pomElements.properties}</properties>
-                            <dependencyManagement>${flatten.pomElements.dependencyManagement}</dependencyManagement>
-                            <dependencies>${flatten.pomElements.dependencies}</dependencies>
-                            <distributionManagement>${flatten.pomElements.distributionManagement}
-                            </distributionManagement>
-                            <repositories>${flatten.pomElements.repositories}</repositories>
-                            <url>${flatten.pomElements.url}</url>
-                            <scm>${flatten.pomElements.scm}</scm>
-                            <developers>${flatten.pomElements.developers}</developers>
-                        </pomElements>
                     </configuration>
                     <executions>
                         <execution>
